@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "BarOO": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
